@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <Project Path="lock/lock.vcxproj" Id="e46fa146-b439-49ed-a95e-fbf1666e8809" />
+  </Folder>
+</Solution>
